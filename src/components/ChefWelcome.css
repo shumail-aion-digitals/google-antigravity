@@ -1,0 +1,83 @@
+.chef-welcome {
+    padding: var(--spacing-xl) 0;
+    background-color: var(--color-bg-primary);
+    position: relative;
+}
+
+.chef-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+.chef-image-container {
+    position: relative;
+    height: 600px;
+    overflow: hidden;
+    border-radius: 4px;
+}
+
+.chef-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+    filter: grayscale(100%) contrast(1.2);
+}
+
+.chef-image-container:hover .chef-image {
+    transform: scale(1.03);
+    filter: grayscale(0%);
+}
+
+.chef-content {
+    padding-left: 2rem;
+}
+
+.text-left {
+    text-align: left;
+}
+
+.chef-quote {
+    font-family: var(--font-heading);
+    font-size: 1.5rem;
+    font-style: italic;
+    color: var(--color-text-primary);
+    margin-bottom: 2rem;
+    line-height: 1.6;
+    position: relative;
+}
+
+.chef-bio {
+    color: var(--color-text-secondary);
+    margin-bottom: 3rem;
+    font-size: 1.1rem;
+}
+
+.chef-signature {
+    font-family: 'Playfair Display', serif;
+    /* Use a script font if available, else Serif */
+    font-size: 3rem;
+    color: var(--color-accent);
+    transform: rotate(-5deg);
+}
+
+@media (max-width: 900px) {
+    .chef-layout {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .chef-content {
+        padding-left: 0;
+    }
+
+    .text-left {
+        text-align: center;
+    }
+
+    .chef-image-container {
+        height: 400px;
+    }
+}
